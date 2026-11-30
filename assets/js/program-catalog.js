@@ -1,14 +1,52 @@
 (function () {
   const groups = [];
+  function resolveCredential(qualification, subject, level) {
+    if (subject === 'SRN Nursing') {
+      return { certificate: 'State Registered Nursing (SRN)', authority: 'Ministry of Public Health (MINSANTE)' };
+    }
+    if (subject === 'Nursing Assistant') {
+      return { certificate: 'Diploma of Nursing Assistant', authority: 'Ministry of Public Health (MINSANTE)' };
+    }
+    if (level === 'masters') {
+      if (qualification.includes('Post Graduate')) {
+        return { certificate: 'Post Graduate Diploma (PGD)', authority: 'University of Bamenda (UBa) & University of Buea (UB)' };
+      }
+      if (subject.includes('MBA')) {
+        return { certificate: 'Master of Business Administration (MBA)', authority: 'University of Bamenda (UBa) & University of Buea (UB)' };
+      }
+      return { certificate: 'Master of Science (MSc)', authority: 'University of Bamenda (UBa) & University of Buea (UB)' };
+    }
+    if (level === 'bsc') {
+      if (qualification.startsWith('Direct')) {
+        return { certificate: 'Direct Bachelor of Science (BSc)', authority: 'University of Bamenda (UBa) & University of Buea (UB)' };
+      }
+      if (qualification.includes('BTech')) {
+        return { certificate: 'Top-Up BTech / BSc Degree', authority: 'University of Bamenda (UBa) & University of Buea (UB)' };
+      }
+      if (qualification.includes('BEd')) {
+        return { certificate: 'Top-Up Bachelor of Education (BEd)', authority: 'University of Bamenda (UBa) & University of Buea (UB)' };
+      }
+      return { certificate: 'Top-Up BSc Degree', authority: 'University of Bamenda (UBa) & University of Buea (UB)' };
+    }
+    return { certificate: 'Higher National Diploma (HND)', authority: 'Ministry of Higher Education (MINESUP)' };
+  }
+
   function add(category, label, qualification, years, subjects, level = 'hnd') {
     let group = groups.find(entry => entry.category === category && entry.label === label);
     if (!group) {
       group = { category, label, level, programs: [] };
       groups.push(group);
     }
-    group.programs.push(...subjects.split('|').map(subject => ({
-      name: [qualification, subject].filter(Boolean).join(' '), years, level
-    })));
+    group.programs.push(...subjects.split('|').map(subject => {
+      const cred = resolveCredential(qualification, subject, level);
+      return {
+        name: [qualification, subject].filter(Boolean).join(' '),
+        years,
+        level,
+        certificate: cred.certificate,
+        authority: cred.authority
+      };
+    }));
   }
 
   const civil = 'Topography|Civil Engineering Technology|Sanitary Installation and Plumbing|Urban Planning|Geotechnics|Building Service Technology|Wood Work';

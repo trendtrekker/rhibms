@@ -180,11 +180,14 @@ document.addEventListener('DOMContentLoaded', () => {
       row.className = 'prog-item-row flex flex-wrap items-center justify-between gap-3 py-3 hover:bg-white/5 px-2 rounded-xl transition-colors';
       const duration = program.years === 1 ? '1 year' : program.years + ' years';
       row.innerHTML = `
-        <div class="flex items-center gap-3">
-          <span class="px-2.5 py-1 rounded-md bg-amber-500/20 border border-amber-500/30 text-amber-300 text-[11px] font-bold shrink-0">
+        <div class="flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-3">
+          <span class="px-2.5 py-1 rounded-md bg-amber-500/20 border border-amber-500/30 text-amber-300 text-[11px] font-bold shrink-0 w-fit">
             ${duration}
           </span>
-          <span class="font-semibold text-white text-xs sm:text-sm prog-title">${program.name}</span>
+          <div>
+            <span class="font-semibold text-white text-xs sm:text-sm prog-title block">${program.name}</span>
+            <span class="text-[11px] text-emerald-200/80 block mt-0.5">Award: ${program.certificate || 'Master\'s Degree'} &bull; Issued by ${program.authority || 'UBa & UB'}</span>
+          </div>
         </div>
         <a href="admissions.html?${new URLSearchParams({ program: program.name })}#apply-wizard" 
            aria-label="Apply for ${program.name}"
@@ -256,10 +259,13 @@ document.addEventListener('DOMContentLoaded', () => {
       row.className = 'prog-item-row flex flex-wrap items-center justify-between gap-x-4 gap-y-1 py-3';
       const duration = program.years === 1 ? '1 year' : program.years + ' years';
       row.innerHTML = `
-        <span class="text-slate-200 font-medium prog-title">${program.name} · ${duration}</span>
+        <div>
+          <span class="text-slate-100 font-semibold prog-title block">${program.name} · ${duration}</span>
+          <span class="text-[11px] text-cyan-200/80 block mt-0.5">Certificate: ${program.certificate || 'Bachelor\'s Degree'} &bull; Issued by ${program.authority || 'UBa & UB'}</span>
+        </div>
         <a href="admissions.html?${new URLSearchParams({ program: program.name })}#apply-wizard"
            aria-label="Apply for ${program.name}"
-           class="px-3 py-1 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-semibold text-xs shadow-sm transition-all">
+           class="px-3 py-1 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-semibold text-xs shadow-sm transition-all shrink-0">
           Apply for BSc &rarr;
         </a>
       `;
@@ -321,10 +327,13 @@ document.addEventListener('DOMContentLoaded', () => {
       row.className = 'prog-item-row flex flex-wrap items-center justify-between gap-x-4 gap-y-1 py-3';
       const duration = program.years === 1 ? '1 year' : program.years + ' years';
       row.innerHTML = `
-        <span class="text-slate-700 font-medium prog-title">${program.name} · ${duration}</span>
+        <div>
+          <span class="text-slate-800 font-semibold prog-title block">${program.name} · ${duration}</span>
+          <span class="text-[11px] text-slate-500 block mt-0.5">Certificate: ${program.certificate || 'Higher National Diploma (HND)'} &bull; Issued by ${program.authority || 'MINESUP'}</span>
+        </div>
         <a href="admissions.html?${new URLSearchParams({ program: program.name })}#apply-wizard"
            aria-label="Apply for ${program.name}"
-           class="font-semibold text-emerald-800 hover:text-emerald-950 underline underline-offset-4">
+           class="font-semibold text-emerald-800 hover:text-emerald-950 underline underline-offset-4 shrink-0">
           Apply
         </a>
       `;
