@@ -814,8 +814,49 @@
         </button>
       </div>
 
-      <!-- Dynamic Photo Feed Grid -->
-      <div id="facebook-photo-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      <!-- Two-Column Layout: Curated Photo Grid (Left) + Live Auto-Updating Facebook Timeline Embed (Right) -->
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Dynamic Photo Feed Grid -->
+        <div id="facebook-photo-grid" class="lg:col-span-8 grid sm:grid-cols-2 gap-6"></div>
+
+        <!-- Official Meta Live Facebook Page Plugin Embed -->
+        <aside class="lg:col-span-4 lg:sticky lg:top-24 bg-white rounded-3xl shadow-lg border border-slate-200 overflow-hidden">
+          <div class="p-4 bg-gradient-to-r from-[#1877F2] to-blue-700 text-white flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+              <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              <div>
+                <h3 class="text-sm font-bold leading-tight">Live Facebook Timeline</h3>
+                <p class="text-[11px] text-blue-100">Auto-updates from @RHIBMS</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-white/20 text-[10px] font-bold uppercase tracking-wider">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-300 animate-pulse"></span>
+              Live
+            </span>
+          </div>
+
+          <div class="p-3 bg-slate-50 flex justify-center overflow-x-auto">
+            <iframe
+              title="RHIBMS Official Facebook Live Timeline"
+              src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FRHIBMS&tabs=timeline&width=360&height=660&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId"
+              width="360"
+              height="660"
+              style="border:none;overflow:hidden;max-width:100%;"
+              scrolling="no"
+              frameborder="0"
+              allowfullscreen="true"
+              loading="lazy"
+              allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+            </iframe>
+          </div>
+
+          <div class="px-4 py-3 bg-white border-t border-slate-100 text-center">
+            <p class="text-[11px] text-slate-500">
+              Using an ad-blocker? <a href="https://www.facebook.com/RHIBMS" target="_blank" rel="noopener noreferrer" class="text-blue-600 font-semibold hover:underline">Open @RHIBMS on Facebook &rarr;</a>
+            </p>
+          </div>
+        </aside>
+      </div>
 
       <!-- Bottom Facebook Connect Banner -->
       <div class="mt-12 rounded-3xl bg-gradient-to-r from-blue-900 via-slate-900 to-brand-dark p-6 sm:p-8 text-white shadow-xl flex flex-col md:flex-row items-center justify-between gap-6 border border-blue-500/20">
