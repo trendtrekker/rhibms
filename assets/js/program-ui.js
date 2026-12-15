@@ -104,15 +104,15 @@ document.addEventListener('DOMContentLoaded', () => {
     <button type="button" data-filter="all" class="prog-filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-brand-dark text-white shadow-md transition-all">
       All Programmes
     </button>
-    <button type="button" data-filter="masters" class="prog-filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 transition-all flex items-center gap-1.5">
+    <button type="button" data-filter="masters" class="prog-filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-[#EAF7E8] text-slate-700 hover:bg-[#cfe8cb] border border-[#16301F]/15 transition-all flex items-center gap-1.5">
       <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
       <span>🎓 Master's &amp; MBA (${mastersGroups.reduce((acc, g) => acc + g.programs.length, 0)})</span>
     </button>
-    <button type="button" data-filter="bsc" class="prog-filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 transition-all flex items-center gap-1.5">
+    <button type="button" data-filter="bsc" class="prog-filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-[#EAF7E8] text-slate-700 hover:bg-[#cfe8cb] border border-[#16301F]/15 transition-all flex items-center gap-1.5">
       <span class="w-2.5 h-2.5 rounded-full bg-blue-500"></span>
       <span>📘 Bachelor's Degrees (${bscGroups.reduce((acc, g) => acc + g.programs.length, 0)})</span>
     </button>
-    <button type="button" data-filter="hnd" class="prog-filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 transition-all flex items-center gap-1.5">
+    <button type="button" data-filter="hnd" class="prog-filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-[#EAF7E8] text-slate-700 hover:bg-[#cfe8cb] border border-[#16301F]/15 transition-all flex items-center gap-1.5">
       <span class="w-2.5 h-2.5 rounded-full bg-emerald-600"></span>
       <span>🏛️ HND Diplomas (${hndGroups.reduce((acc, g) => acc + g.programs.length, 0)})</span>
     </button>
@@ -281,8 +281,8 @@ document.addEventListener('DOMContentLoaded', () => {
   hndSection.className = 'tier-section space-y-4 transition-all';
   hndSection.dataset.tier = 'hnd';
   hndSection.innerHTML = `
-    <div class="rounded-3xl bg-white p-6 sm:p-8 text-slate-800 shadow-xl border border-slate-200/90 space-y-5">
-      <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-100">
+    <div class="rounded-3xl bg-[#EAF7E8] p-6 sm:p-8 text-slate-800 shadow-xl border border-[#16301F]/15 space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[#16301F]/10">
         <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 text-xs font-bold border border-emerald-200 uppercase tracking-wider">
           <span>🏛️</span> National Diplomas &amp; Certifications
         </span>
@@ -306,11 +306,11 @@ document.addEventListener('DOMContentLoaded', () => {
   const hndCardsContainer = hndSection.querySelector('#hnd-cards-container');
   for (const group of hndGroups) {
     const details = document.createElement('details');
-    details.className = 'prog-group-card rounded-2xl border border-slate-200 bg-slate-50/50 overflow-hidden shadow-sm transition-all';
+    details.className = 'prog-group-card rounded-2xl border border-[#16301F]/15 bg-[#d9eed6] overflow-hidden shadow-sm transition-all';
     details.dataset.level = 'hnd';
 
     const summary = document.createElement('summary');
-    summary.className = 'cursor-pointer px-5 py-4 font-bold text-slate-800 hover:bg-slate-100/80 flex items-center justify-between text-sm sm:text-base';
+    summary.className = 'cursor-pointer px-5 py-4 font-bold text-slate-800 hover:bg-[#cfe8cb] flex items-center justify-between text-sm sm:text-base';
     summary.innerHTML = `
       <span class="flex items-center gap-2">
         <span class="text-brand-pine">▪</span>
@@ -402,7 +402,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (b === btn) {
         b.className = 'prog-filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-brand-dark text-white shadow-md transition-all';
       } else {
-        b.className = 'prog-filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 transition-all flex items-center gap-1.5';
+        b.className = 'prog-filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-[#EAF7E8] text-slate-700 hover:bg-[#cfe8cb] border border-[#16301F]/15 transition-all flex items-center gap-1.5';
       }
     }
     applyFilterAndSearch();

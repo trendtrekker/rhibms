@@ -37,7 +37,7 @@
   </script>
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body class="bg-[#EAF7E8]/45 text-slate-800 antialiased selection:bg-brand-emerald selection:text-white">
+<body class="bg-[#EAF7E8] text-slate-800 antialiased selection:bg-brand-emerald selection:text-white">
 
   <!-- TOP BAR -->
   <div class="bg-brand-dark text-slate-300 text-xs py-2 px-4 border-b border-emerald-900/60 hidden md:block">
@@ -58,7 +58,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
         <a href="index.html" class="flex items-center gap-3.5 group">
-          <div class="w-12 h-12 rounded-xl bg-white shadow-md p-1 border border-emerald-100 flex items-center justify-center">
+          <div class="w-12 h-12 rounded-xl bg-[#EAF7E8] shadow-md p-1 border border-emerald-100 flex items-center justify-center">
             <img src="assets/images/branding/rhibms-crest.png" alt="RHIBMS Logo" class="w-full h-full object-contain">
           </div>
           <div class="flex flex-col">
@@ -111,15 +111,15 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
 
       <!-- Controls -->
-      <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+      <div class="bg-[#EAF7E8] rounded-2xl p-5 shadow-sm border border-[#16301F]/15 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         <div class="flex flex-wrap items-center gap-2">
           <button type="button" data-sem="all" class="cal-sem-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-dark text-white shadow-sm transition-all">All Semesters</button>
-          <button type="button" data-sem="1" class="cal-sem-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">1st Semester (Jul 2026 &ndash; Mar 2027)</button>
-          <button type="button" data-sem="2" class="cal-sem-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">2nd Semester (Mar 2027 &ndash; Oct 2027)</button>
+          <button type="button" data-sem="1" class="cal-sem-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-[#cfe8cb] text-slate-700 hover:bg-[#c3e2be] transition-all">1st Semester (Jul 2026 &ndash; Mar 2027)</button>
+          <button type="button" data-sem="2" class="cal-sem-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-[#cfe8cb] text-slate-700 hover:bg-[#c3e2be] transition-all">2nd Semester (Mar 2027 &ndash; Oct 2027)</button>
         </div>
 
         <div class="flex flex-col sm:flex-row gap-3">
-          <select id="cal-type-filter" class="rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-xs sm:text-sm font-medium text-slate-700 focus:border-emerald-600 focus:outline-none">
+          <select id="cal-type-filter" class="rounded-xl border border-slate-300 bg-[#EAF7E8] px-3.5 py-2 text-xs sm:text-sm font-medium text-slate-700 focus:border-emerald-600 focus:outline-none">
             <option value="all">All Activity Types</option>
             <option value="academic">Lectures &amp; Registration</option>
             <option value="internship">Clinical &amp; Community Internships</option>
@@ -127,12 +127,12 @@
             <option value="student-affairs">Student Affairs, Sports &amp; Celebrations</option>
             <option value="governance">Staff, Governance &amp; Admissions</option>
           </select>
-          <input id="cal-search" type="search" placeholder="Search date, event, or office..." class="rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-xs sm:text-sm focus:border-emerald-600 focus:outline-none">
+          <input id="cal-search" type="search" placeholder="Search date, event, or office..." class="rounded-xl border border-slate-300 bg-[#EAF7E8] px-3.5 py-2 text-xs sm:text-sm focus:border-emerald-600 focus:outline-none">
         </div>
       </div>
 
       <!-- Table -->
-      <div class="bg-white rounded-3xl shadow-md border border-slate-200 overflow-hidden">
+      <div class="bg-[#EAF7E8] rounded-3xl shadow-md border border-[#16301F]/15 overflow-hidden">
         <div class="overflow-x-auto">
           <table class="w-full text-left border-collapse">
             <thead>
@@ -157,7 +157,7 @@
           <p class="font-bold text-brand-dark">Authorized &amp; Issued by the Office of the Registrar, RHIBMS Buea</p>
           <p class="text-slate-600 mt-0.5">Signed: Registrar RHIBMS (M.Ed Adm | Ph.D Adm) &bull; Dated 20/09/2026</p>
         </div>
-        <button onclick="window.print()" class="px-4 py-2 rounded-xl bg-white border border-emerald-300 text-brand-pine font-bold hover:bg-emerald-100 transition-colors shrink-0">
+        <button onclick="window.print()" class="px-4 py-2 rounded-xl bg-[#EAF7E8] border border-emerald-300 text-brand-pine font-bold hover:bg-emerald-100 transition-colors shrink-0">
           Print Calendar
         </button>
       </div>
@@ -289,7 +289,7 @@
             : '<span class="px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 text-[11px] font-bold whitespace-nowrap">2nd Sem</span>';
 
           const tr = document.createElement('tr');
-          tr.className = 'hover:bg-slate-50 transition-colors';
+          tr.className = 'hover:bg-[#d9eed6] transition-colors';
           tr.innerHTML = `
             <td class="py-3.5 px-5 align-top">${semBadge}</td>
             <td class="py-3.5 px-5 align-top font-semibold text-slate-900 whitespace-nowrap">${ev.period}</td>
@@ -305,10 +305,10 @@
           activeSem = btn.dataset.sem;
           document.querySelectorAll('.cal-sem-btn').forEach(b => {
             b.classList.remove('bg-brand-dark', 'text-white', 'shadow-sm');
-            b.classList.add('bg-slate-100', 'text-slate-700');
+            b.classList.add('bg-[#cfe8cb]', 'text-slate-700');
           });
           btn.classList.add('bg-brand-dark', 'text-white', 'shadow-sm');
-          btn.classList.remove('bg-slate-100', 'text-slate-700');
+          btn.classList.remove('bg-[#cfe8cb]', 'text-slate-700');
           render();
         });
       });

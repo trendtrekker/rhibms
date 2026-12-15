@@ -140,12 +140,12 @@
 
       filtered.forEach(post => {
         const card = document.createElement('article');
-        card.className = 'bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/90 flex flex-col group';
+        card.className = 'bg-[#EAF7E8] rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-[#16301F]/15 flex flex-col group';
         card.innerHTML = `
           <!-- Card Header: Facebook Page Identity -->
-          <div class="p-4 flex items-center justify-between border-b border-slate-100">
+          <div class="p-4 flex items-center justify-between border-b border-[#16301F]/10">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-full bg-slate-50 border border-slate-200 p-0.5 overflow-hidden flex items-center justify-center shrink-0">
+              <div class="w-10 h-10 rounded-full bg-[#d9eed6] border border-[#16301F]/15 p-0.5 overflow-hidden flex items-center justify-center shrink-0">
                 <img src="assets/images/branding/rhibms-crest.png" alt="RHIBMS Crest" class="w-full h-full object-contain">
               </div>
               <div class="leading-tight">
@@ -166,10 +166,10 @@
           </div>
 
           <!-- Photo Container with Click to Enlarge -->
-          <div class="relative aspect-[4/3] overflow-hidden bg-slate-100 cursor-pointer group/img" onclick="window.openLightbox('${post.image}', '${post.caption.replace(/'/g, "\\'")}')">
+          <div class="relative aspect-[4/3] overflow-hidden bg-[#cfe8cb] cursor-pointer group/img" onclick="window.openLightbox('${post.image}', '${post.caption.replace(/'/g, "\\'")}')">
             <img src="${post.image}" alt="${post.caption.substring(0, 60)}" class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-500" loading="lazy">
             <div class="absolute inset-0 bg-slate-950/20 opacity-0 group-hover/img:opacity-100 transition-opacity flex items-center justify-center">
-              <span class="px-3.5 py-1.5 rounded-full bg-white/90 backdrop-blur-sm text-slate-900 font-semibold text-xs shadow-md flex items-center gap-1.5">
+              <span class="px-3.5 py-1.5 rounded-full bg-[#EAF7E8]/95 backdrop-blur-sm text-slate-900 font-semibold text-xs shadow-md flex items-center gap-1.5">
                 <svg class="w-4 h-4 text-slate-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
                 <span>Click to Enlarge</span>
               </span>
@@ -183,7 +183,7 @@
             </p>
 
             <!-- Interaction Bar -->
-            <div class="pt-3 mt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+            <div class="pt-3 mt-3 border-t border-[#16301F]/10 flex items-center justify-between text-xs text-slate-500">
               <div class="flex items-center gap-3">
                 <span class="flex items-center gap-1">
                   <svg class="w-3.5 h-3.5 text-blue-500 fill-current" viewBox="0 0 20 20"><path d="M2 10.5a1.5 1.5 0 113 0v6a1.5 1.5 0 01-3 0v-6zM6 10.333v5.43a2 2 0 001.106 1.79l.05.025A4 4 0 008.943 18h5.416a2 2 0 001.962-1.608l1.2-6A2 2 0 0015.56 8H12V4a2 2 0 00-2-2 1 1 0 00-1 1v.667a4 4 0 01-.8 2.4L6.8 7.933a4 4 0 00-.8 2.4z"/></svg>
@@ -211,10 +211,10 @@
       btn.addEventListener('click', () => {
         filterBtns.forEach(b => {
           b.classList.remove('bg-blue-600', 'text-white', 'shadow-md');
-          b.classList.add('bg-white', 'text-slate-700', 'hover:bg-slate-100');
+          b.classList.add('bg-[#EAF7E8]', 'text-slate-700', 'hover:bg-[#cfe8cb]');
         });
         btn.classList.add('bg-blue-600', 'text-white', 'shadow-md');
-        btn.classList.remove('bg-white', 'text-slate-700', 'hover:bg-slate-100');
+        btn.classList.remove('bg-[#EAF7E8]', 'text-slate-700', 'hover:bg-[#cfe8cb]');
         const filter = btn.dataset.filter || 'all';
         displayPosts(filter);
       });

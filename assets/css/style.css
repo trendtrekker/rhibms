@@ -44,24 +44,25 @@
 html {
   scroll-behavior: smooth;
   font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: #EAF7E8;
 }
 
 /* Glassmorphism */
 .glass-nav {
-  background: rgba(255, 255, 255, 0.94);
+  background: rgba(234, 247, 232, 0.94);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(22, 48, 31, 0.1);
+  border-bottom: 1px solid rgba(22, 48, 31, 0.14);
 }
 
 .glass-nav-scrolled {
-  box-shadow: 0 10px 25px -5px rgba(22, 48, 31, 0.1), 0 8px 10px -6px rgba(22, 48, 31, 0.05);
+  box-shadow: 0 10px 25px -5px rgba(22, 48, 31, 0.12), 0 8px 10px -6px rgba(22, 48, 31, 0.06);
 }
 
 .glass-card {
-  background: rgba(255, 255, 255, 0.9);
+  background: rgba(234, 247, 232, 0.92);
   backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(125, 194, 66, 0.35);
 }
 
 .glass-card-dark {

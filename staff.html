@@ -37,7 +37,7 @@
   </script>
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body class="bg-[#EAF7E8]/45 text-slate-800 antialiased selection:bg-brand-emerald selection:text-white">
+<body class="bg-[#EAF7E8] text-slate-800 antialiased selection:bg-brand-emerald selection:text-white">
 
   <!-- TOP BAR -->
   <div class="bg-brand-dark text-slate-300 text-xs py-2 px-4 border-b border-emerald-900/60 hidden md:block">
@@ -58,7 +58,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
         <a href="index.html" class="flex items-center gap-3.5 group">
-          <div class="w-12 h-12 rounded-xl bg-white shadow-md p-1 border border-emerald-100 flex items-center justify-center">
+          <div class="w-12 h-12 rounded-xl bg-[#EAF7E8] shadow-md p-1 border border-emerald-100 flex items-center justify-center">
             <img src="assets/images/branding/rhibms-crest.png" alt="RHIBMS Logo" class="w-full h-full object-contain">
           </div>
           <div class="flex flex-col">
@@ -103,7 +103,7 @@
   </section>
 
   <!-- RECRUITMENT & PEDAGOGIC INDUCTION BANNER -->
-  <section class="py-10 bg-white border-b border-slate-200">
+  <section class="py-10 bg-[#EAF7E8] border-b border-[#16301F]/15">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="rounded-3xl bg-gradient-to-r from-emerald-950 via-brand-dark to-slate-900 text-white p-6 sm:p-8 shadow-lg flex flex-col lg:flex-row lg:items-center justify-between gap-6">
         <div class="space-y-2 max-w-2xl">
@@ -134,19 +134,19 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
 
       <!-- Search & Filters -->
-      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-white p-5 rounded-2xl shadow-sm border border-slate-200">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-[#EAF7E8] p-5 rounded-2xl shadow-sm border border-[#16301F]/15">
         <div class="flex flex-wrap gap-2">
           <button type="button" data-role="all" class="staff-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-dark text-white shadow-sm transition-all">All Staff (122)</button>
-          <button type="button" data-role="leadership" class="staff-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">Professors &amp; Doctors</button>
-          <button type="button" data-role="faculty" class="staff-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">Lecturers &amp; Admin Staff</button>
+          <button type="button" data-role="leadership" class="staff-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-[#cfe8cb] text-slate-700 hover:bg-[#c3e2be] transition-all">Professors &amp; Doctors</button>
+          <button type="button" data-role="faculty" class="staff-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-[#cfe8cb] text-slate-700 hover:bg-[#c3e2be] transition-all">Lecturers &amp; Admin Staff</button>
         </div>
         <div class="w-full md:w-80">
-          <input id="staff-search" type="search" placeholder="Search staff name or contact..." class="w-full rounded-xl border border-slate-300 bg-white px-4 py-2 text-xs sm:text-sm focus:border-emerald-600 focus:outline-none">
+          <input id="staff-search" type="search" placeholder="Search staff name or contact..." class="w-full rounded-xl border border-slate-300 bg-[#EAF7E8] px-4 py-2 text-xs sm:text-sm focus:border-emerald-600 focus:outline-none">
         </div>
       </div>
 
       <!-- Staff Table -->
-      <div class="bg-white rounded-3xl shadow-md border border-slate-200 overflow-hidden">
+      <div class="bg-[#EAF7E8] rounded-3xl shadow-md border border-[#16301F]/15 overflow-hidden">
         <div class="overflow-x-auto">
           <table class="w-full text-left border-collapse">
             <thead>
@@ -342,14 +342,14 @@
           const senior = isSenior(item);
           const badge = senior
             ? '<span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 text-[11px] font-bold">' + item.role + '</span>'
-            : '<span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-[11px] font-medium">' + item.role + '</span>';
+            : '<span class="px-2.5 py-0.5 rounded-full bg-[#cfe8cb] text-slate-700 text-[11px] font-medium">' + item.role + '</span>';
 
           const contactText = item.contact
             ? `<a href="tel:+237${item.contact}" class="text-brand-pine font-semibold hover:underline">(+237) ${item.contact}</a>`
             : '<span class="text-slate-400">Via Registrar Office</span>';
 
           const tr = document.createElement('tr');
-          tr.className = 'hover:bg-slate-50 transition-colors';
+          tr.className = 'hover:bg-[#d9eed6] transition-colors';
           tr.innerHTML = `
             <td class="py-3 px-5 text-slate-400 font-semibold">${item.sn}</td>
             <td class="py-3 px-5 font-bold text-slate-900">${item.name}</td>
@@ -365,10 +365,10 @@
           activeRole = btn.dataset.role;
           document.querySelectorAll('.staff-filter-btn').forEach(b => {
             b.classList.remove('bg-brand-dark', 'text-white', 'shadow-sm');
-            b.classList.add('bg-slate-100', 'text-slate-700');
+            b.classList.add('bg-[#cfe8cb]', 'text-slate-700');
           });
           btn.classList.add('bg-brand-dark', 'text-white', 'shadow-sm');
-          btn.classList.remove('bg-slate-100', 'text-slate-700');
+          btn.classList.remove('bg-[#cfe8cb]', 'text-slate-700');
           render();
         });
       });
