@@ -90,10 +90,10 @@ document.addEventListener('DOMContentLoaded', () => {
     currentSlide = (index + heroSlides.length) % heroSlides.length;
     const slide = heroSlides[currentSlide];
 
-    heroBg.style.opacity = '0.3';
+    heroBg.style.opacity = '0.2';
     setTimeout(() => {
       heroBg.style.backgroundImage = `url('${slide.image}')`;
-      heroBg.style.opacity = '0.8';
+      heroBg.style.opacity = '0.45';
     }, 250);
 
     if (heroTag) heroTag.innerHTML = slide.tag;
