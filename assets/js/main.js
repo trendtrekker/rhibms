@@ -41,61 +41,64 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // Hero Slider logic
+  // Hero Slider logic (Multi-Faculty Showcase)
   const heroSlides = [
     {
+      image: 'assets/images/real_rhibms/campus-building-blueglass-1.jpg',
+      tag: 'MINESUP & MINSANTE Accredited • 17 Years of Excellence',
+      title: 'Shaping Leaders in Management, Engineering &amp; Health Sciences',
+      desc: 'With 17 years of training, 10,000+ certified graduates, and 6,800+ active students, RHIBMS Buea is mentored by the University of Buea and the University of Bamenda across 149 accredited HND, BSc, MBA &amp; MSc programmes.'
+    },
+    {
+      image: 'assets/images/real_rhibms/orientation-lecture-hall.jpg',
+      tag: 'School of Management Sciences &amp; Accounting',
+      title: 'Accounting, Banking &amp; Finance, Project Management &amp; MBA',
+      desc: 'Industry-aligned business education covering Accounting, Marketing, Human Resource Management, Logistics &amp; Supply Chain, and executive MBA tracks mentored by UB and UBa.'
+    },
+    {
+      image: 'assets/images/real_rhibms/classroom-lecture-projector.jpg',
+      tag: 'School of Civil &amp; Computer Engineering',
+      title: 'Civil Engineering, Topography, Software &amp; Cyber Security',
+      desc: 'Hands-on technical mastery in Civil Engineering Technology, Urban Planning, Geotechnics, Software Engineering, Information &amp; Cyber Security, and Industrial Computing.'
+    },
+    {
       image: 'assets/images/hero/hero-nursing-editorial.jpg',
-      tag: 'Accredited Healthcare Training in Cameroon',
-      title: 'Shaping Cameroon’s Healthcare & Biomedical Leaders',
-      desc: 'Nationally accredited professional training approved by Cameroon’s Ministry of Public Health and Ministry of Higher Education. 100% hands-on clinical mastery and international career pathways.',
-      primaryBtn: 'Explore Programs',
-      primaryLink: '#programs',
-      secondaryBtn: 'Apply for 2026/2027',
-      secondaryLink: '#apply'
+      tag: 'School of Biomedical &amp; Health Sciences',
+      title: 'Nursing, Midwifery, Med Lab, Pharmacy &amp; Public Health',
+      desc: 'Approved by the Ministry of Public Health (MINSANTE) and MINESUP. Train inside hospital-grade simulation wards, diagnostic labs, and clinical rotations for SRN, HND, BSc, and MSc degrees.'
     },
     {
-      image: 'assets/images/hero/hero-research-editorial.jpg',
-      tag: 'Cutting-Edge Practical Laboratories',
-      title: 'Advanced Biomedical Sciences & Clinical Practice',
-      desc: 'Master diagnostics, pharmacy technology, and nursing in ultra-modern simulation wards and laboratory environments under certified medical consultants.',
-      primaryBtn: 'View Health Programs',
-      primaryLink: '#programs',
-      secondaryBtn: 'Campus Virtual Tour',
-      secondaryLink: '#facilities'
-    },
-    {
-      image: 'assets/images/hero/hero-campus-editorial.jpg',
-      tag: 'Proven Career Placement',
-      title: 'Over 3,000+ Certified Graduates in Top Hospitals & Firms',
-      desc: 'With a 90%+ employment rate, RHIBMS equips every student with industry-relevant skills, ethical leadership, and graduate startup capital grants.',
-      primaryBtn: 'Read Success Stories',
-      primaryLink: '#news',
-      secondaryBtn: 'Start Application',
-      secondaryLink: '#apply'
+      image: 'assets/images/news/international-partnership.jpg',
+      tag: 'Global Partnerships &amp; International Academic Trips',
+      title: 'International Excursions, UMES (USA) &amp; Covenant University',
+      desc: 'Expanding global horizons through our International Academic Excursions and formal academic partnerships with the University of Maryland Eastern Shore (UMES) and Covenant University.'
     }
   ];
 
   let currentSlide = 0;
+  let slideTimer = null;
   const heroBg = document.getElementById('hero-bg');
   const heroTag = document.getElementById('hero-tag');
   const heroTitle = document.getElementById('hero-title');
   const heroDesc = document.getElementById('hero-desc');
   const heroDots = document.querySelectorAll('.hero-dot');
+  const heroPrev = document.getElementById('hero-prev');
+  const heroNext = document.getElementById('hero-next');
 
   function updateHeroSlide(index) {
     if (!heroBg || !heroTitle) return;
-    currentSlide = index;
+    currentSlide = (index + heroSlides.length) % heroSlides.length;
     const slide = heroSlides[currentSlide];
 
     heroBg.style.opacity = '0.3';
     setTimeout(() => {
       heroBg.style.backgroundImage = `url('${slide.image}')`;
-      heroBg.style.opacity = '1';
+      heroBg.style.opacity = '0.8';
     }, 250);
 
-    if (heroTag) heroTag.textContent = slide.tag;
+    if (heroTag) heroTag.innerHTML = slide.tag;
     heroTitle.innerHTML = slide.title;
-    if (heroDesc) heroDesc.textContent = slide.desc;
+    if (heroDesc) heroDesc.innerHTML = slide.desc;
 
     heroDots.forEach((dot, idx) => {
       if (idx === currentSlide) {
@@ -108,15 +111,36 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  function resetSlideTimer() {
+    if (slideTimer) clearInterval(slideTimer);
+    slideTimer = setInterval(() => {
+      updateHeroSlide(currentSlide + 1);
+    }, 6500);
+  }
+
   if (heroDots.length > 0) {
     heroDots.forEach((dot, idx) => {
-      dot.addEventListener('click', () => updateHeroSlide(idx));
+      dot.addEventListener('click', () => {
+        updateHeroSlide(idx);
+        resetSlideTimer();
+      });
     });
 
-    setInterval(() => {
-      currentSlide = (currentSlide + 1) % heroSlides.length;
-      updateHeroSlide(currentSlide);
-    }, 7000);
+    if (heroPrev) {
+      heroPrev.addEventListener('click', () => {
+        updateHeroSlide(currentSlide - 1);
+        resetSlideTimer();
+      });
+    }
+
+    if (heroNext) {
+      heroNext.addEventListener('click', () => {
+        updateHeroSlide(currentSlide + 1);
+        resetSlideTimer();
+      });
+    }
+
+    resetSlideTimer();
   }
 
   // Stats Counter Animation

@@ -168,10 +168,10 @@
     </div>
   </div>
 
-  <!-- HERO SECTION WITH THREE.JS 3D ANIMATION & DYNAMIC SLIDER -->
-  <section id="hero-section" class="relative min-h-[640px] lg:min-h-[740px] flex items-center text-white overflow-hidden bg-brand-dark">
+  <!-- HERO SECTION WITH THREE.JS 3D ANIMATION & DYNAMIC MULTI-FACULTY SLIDER -->
+  <section id="hero-section" class="relative min-h-[640px] lg:min-h-[760px] flex items-center text-white overflow-hidden bg-brand-dark">
     <!-- Background Image Layer -->
-    <div id="hero-bg" class="absolute inset-0 bg-cover bg-center transition-all duration-700 opacity-80 scale-100" style="background-image: url('assets/images/hero/hero-nursing-editorial.jpg');"></div>
+    <div id="hero-bg" class="absolute inset-0 bg-cover bg-center transition-all duration-700 opacity-80 scale-100" style="background-image: url('assets/images/real_rhibms/campus-building-blueglass-1.jpg');"></div>
     
     <!-- Hero Gradient Overlay -->
     <div class="absolute inset-0 hero-gradient-overlay z-[2]"></div>
@@ -190,23 +190,23 @@
           <!-- Announcement Pill -->
           <div id="hero-tag-pill" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-xs sm:text-sm font-medium text-emerald-300 w-fit">
             <span class="w-2 h-2 rounded-full bg-brand-amber animate-ping"></span>
-            <span id="hero-tag">Accredited Healthcare Training in Cameroon</span>
+            <span id="hero-tag">MINESUP &amp; MINSANTE Accredited &bull; 17 Years of Excellence</span>
           </div>
 
           <!-- Hero Headline -->
           <h1 id="hero-title" class="text-3xl sm:text-5xl lg:text-6xl font-extrabold font-serif tracking-tight leading-[1.15] text-white">
-            Shaping Cameroon’s Healthcare &amp; Biomedical Leaders
+            Shaping Leaders in Management, Engineering &amp; Health Sciences
           </h1>
 
           <!-- Hero Subtext -->
           <p id="hero-desc" class="text-base sm:text-lg lg:text-xl text-slate-200 max-w-2xl font-normal leading-relaxed">
-            Nationally accredited professional training approved by Cameroon’s Ministry of Public Health and Ministry of Higher Education. 100% hands-on clinical mastery, state-of-the-art simulation labs, and global university pathways.
+            With 17 years of training, 10,000+ certified graduates, and 6,800+ active students, RHIBMS Buea is mentored by the University of Buea and the University of Bamenda across 149 accredited HND, BSc, MBA &amp; MSc programmes.
           </p>
 
-          <!-- Dual CTAs -->
-          <div class="flex flex-wrap items-center gap-4 pt-2">
+          <!-- Dual CTAs + Facebook Link -->
+          <div class="flex flex-wrap items-center gap-3.5 pt-2">
             <a href="#programs" class="hero-cta-btn px-7 py-3.5 rounded-xl bg-gradient-to-r from-brand-amber to-amber-500 text-brand-dark font-bold text-sm sm:text-base shadow-xl shadow-amber-500/20 hover:scale-105 hover:shadow-amber-500/30 transition-all flex items-center gap-2">
-              <span>Explore 20+ Programs</span>
+              <span>Explore 149 Programs</span>
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
             </a>
             
@@ -214,13 +214,26 @@
               <svg class="w-5 h-5 text-brand-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
               <span>Apply for 2026/2027</span>
             </a>
+
+            <a href="https://www.facebook.com/RHIBMS" target="_blank" rel="noopener noreferrer" class="hero-cta-btn px-5 py-3.5 rounded-xl bg-[#1877F2]/90 hover:bg-[#1877F2] text-white font-semibold text-sm shadow-lg transition-all flex items-center gap-2">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              <span>@RHIBMS</span>
+            </a>
           </div>
 
-          <!-- Slider Dots -->
-          <div class="flex items-center gap-2.5 pt-4">
-            <button class="hero-dot w-8 h-3 rounded-full bg-amber-400 transition-all" aria-label="Slide 1"></button>
-            <button class="hero-dot w-3 h-3 rounded-full bg-white/50 hover:bg-white transition-all" aria-label="Slide 2"></button>
-            <button class="hero-dot w-3 h-3 rounded-full bg-white/50 hover:bg-white transition-all" aria-label="Slide 3"></button>
+          <!-- Slider Controls & Dots (5 Faculties / Showcase Slides) -->
+          <div class="flex items-center gap-4 pt-4">
+            <div class="flex items-center gap-2">
+              <button id="hero-prev" type="button" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/25 border border-white/20 flex items-center justify-center text-white transition-all" aria-label="Previous slide">&lsaquo;</button>
+              <button id="hero-next" type="button" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/25 border border-white/20 flex items-center justify-center text-white transition-all" aria-label="Next slide">&rsaquo;</button>
+            </div>
+            <div class="flex items-center gap-2">
+              <button class="hero-dot w-8 h-3 rounded-full bg-amber-400 transition-all" aria-label="Slide 1: Multi-Faculty Excellence"></button>
+              <button class="hero-dot w-3 h-3 rounded-full bg-white/50 hover:bg-white transition-all" aria-label="Slide 2: Management &amp; Accounting"></button>
+              <button class="hero-dot w-3 h-3 rounded-full bg-white/50 hover:bg-white transition-all" aria-label="Slide 3: Civil &amp; Computer Engineering"></button>
+              <button class="hero-dot w-3 h-3 rounded-full bg-white/50 hover:bg-white transition-all" aria-label="Slide 4: Health &amp; Biomedical Sciences"></button>
+              <button class="hero-dot w-3 h-3 rounded-full bg-white/50 hover:bg-white transition-all" aria-label="Slide 5: International Trips &amp; Partnerships"></button>
+            </div>
           </div>
 
         </div>
@@ -229,7 +242,7 @@
         <div class="lg:col-span-4 hidden lg:block">
           <div id="hero-highlight-card" class="glass-card-dark p-6 rounded-2xl shadow-2xl border border-white/15 space-y-5">
             <div class="flex items-center justify-between pb-3 border-b border-white/10">
-              <span class="text-xs uppercase tracking-wider font-bold text-brand-amber">Campus Highlights</span>
+              <span class="text-xs uppercase tracking-wider font-bold text-brand-amber">Institutional Highlights</span>
               <span class="text-xs text-emerald-400 font-semibold flex items-center gap-1">
                 <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Buea Campus
               </span>
@@ -241,30 +254,30 @@
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
               </div>
               <div>
-                <h4 class="text-sm font-bold text-white">Guaranteed National Certification</h4>
-                <p class="text-xs text-slate-300 mt-0.5">Approved diplomas recognized by the Ministry of Public Health for state registration.</p>
+                <h4 class="text-sm font-bold text-white">MINESUP &amp; MINSANTE Accredited</h4>
+                <p class="text-xs text-slate-300 mt-0.5">Mentored by both Anglo-Saxon universities: University of Buea (UB) &amp; University of Bamenda (UBa).</p>
               </div>
             </div>
 
             <!-- Feature 2 -->
             <div class="hero-feature-item flex items-start gap-3.5">
               <div class="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center shrink-0">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
               </div>
               <div>
-                <h4 class="text-sm font-bold text-white">Clinical Simulation Wards</h4>
-                <p class="text-xs text-slate-300 mt-0.5">Modern medical equipment, mannequins, diagnostics, and regional hospital clinical rotations.</p>
+                <h4 class="text-sm font-bold text-white">Management, Civil Eng. &amp; Health</h4>
+                <p class="text-xs text-slate-300 mt-0.5">Accounting, Finance, Civil &amp; Software Engineering, Nursing, Lab Science, Agriculture &amp; MBA/MSc.</p>
               </div>
             </div>
 
             <!-- Feature 3 -->
             <div class="hero-feature-item flex items-start gap-3.5">
               <div class="w-10 h-10 rounded-xl bg-blue-500/20 text-blue-400 flex items-center justify-center shrink-0">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
               </div>
               <div>
-                <h4 class="text-sm font-bold text-white">Startup Capital Awards</h4>
-                <p class="text-xs text-slate-300 mt-0.5">RHIBMS awards seed funding and grants to empower graduating students into entrepreneurship.</p>
+                <h4 class="text-sm font-bold text-white">Global Trips, UMES &amp; Covenant Univ.</h4>
+                <p class="text-xs text-slate-300 mt-0.5">Annual International Academic Excursions and partnerships with UMES (USA) &amp; Covenant University.</p>
               </div>
             </div>
 
@@ -286,27 +299,27 @@
     <div class="bg-white rounded-2xl shadow-xl border border-slate-100 p-6 sm:p-8 grid grid-cols-2 md:grid-cols-4 gap-6 text-center divide-y md:divide-y-0 md:divide-x divide-slate-100">
       
       <div class="pt-4 md:pt-0">
-        <div class="text-3xl sm:text-4xl lg:text-5xl font-black font-serif text-brand-pine counter-val" data-target="15" data-suffix="+">15+</div>
-        <p class="text-xs sm:text-sm font-bold text-slate-700 mt-1 uppercase tracking-wider">Years of Excellence</p>
-        <p class="text-xs text-slate-400 mt-0.5">Founded in 2010</p>
+        <div class="text-3xl sm:text-4xl lg:text-5xl font-black font-serif text-brand-pine counter-val" data-target="17" data-suffix="+">17+</div>
+        <p class="text-xs sm:text-sm font-bold text-slate-700 mt-1 uppercase tracking-wider">Years of Training</p>
+        <p class="text-xs text-slate-400 mt-0.5">17 Years of Academic Excellence</p>
       </div>
 
       <div class="pt-4 md:pt-0">
-        <div class="text-3xl sm:text-4xl lg:text-5xl font-black font-serif text-brand-pine counter-val" data-target="3000" data-suffix="+">3,000+</div>
-        <p class="text-xs sm:text-sm font-bold text-slate-700 mt-1 uppercase tracking-wider">Certified Alumni</p>
-        <p class="text-xs text-slate-400 mt-0.5">In Healthcare &amp; Industry</p>
+        <div class="text-3xl sm:text-4xl lg:text-5xl font-black font-serif text-brand-pine counter-val" data-target="10000" data-suffix="+">10,000+</div>
+        <p class="text-xs sm:text-sm font-bold text-slate-700 mt-1 uppercase tracking-wider">Certified Graduates</p>
+        <p class="text-xs text-slate-400 mt-0.5">Health, Management &amp; Engineering</p>
       </div>
 
       <div class="pt-4 md:pt-0">
-        <div class="text-3xl sm:text-4xl lg:text-5xl font-black font-serif text-brand-amber counter-val" data-target="90" data-suffix="%+">90%+</div>
-        <p class="text-xs sm:text-sm font-bold text-slate-700 mt-1 uppercase tracking-wider">Employment Rate</p>
-        <p class="text-xs text-slate-400 mt-0.5">Top Hospitals &amp; Firms</p>
+        <div class="text-3xl sm:text-4xl lg:text-5xl font-black font-serif text-brand-amber counter-val" data-target="6800" data-suffix="+">6,800+</div>
+        <p class="text-xs sm:text-sm font-bold text-slate-700 mt-1 uppercase tracking-wider">Current Enrolment</p>
+        <p class="text-xs text-slate-400 mt-0.5">Active Students (2026/2027)</p>
       </div>
 
       <div class="pt-4 md:pt-0">
-        <div class="text-3xl sm:text-4xl lg:text-5xl font-black font-serif text-brand-pine counter-val" data-target="20" data-suffix="+">20+</div>
+        <div class="text-3xl sm:text-4xl lg:text-5xl font-black font-serif text-brand-pine counter-val" data-target="149" data-suffix="">149</div>
         <p class="text-xs sm:text-sm font-bold text-slate-700 mt-1 uppercase tracking-wider">Accredited Programs</p>
-        <p class="text-xs text-slate-400 mt-0.5">Across 4 Dynamic Schools</p>
+        <p class="text-xs text-slate-400 mt-0.5">HND, BSc, MBA, MSc &amp; MINSANTE</p>
       </div>
 
     </div>
@@ -316,45 +329,67 @@
   <section class="py-12 bg-slate-50 border-b border-slate-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <p class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-6">
-        Accredited by National Ministries &amp; Partnered with Global Universities
+        Under MINESUP &amp; MINSANTE &bull; Mentored by University of Buea &amp; University of Bamenda &bull; Global University Partners
       </p>
-      <div class="flex flex-wrap items-center justify-center gap-8 md:gap-14 opacity-85 grayscale hover:grayscale-0 transition-all">
+      <div class="flex flex-wrap items-center justify-center gap-4 md:gap-6 transition-all">
         
-        <!-- UMES USA -->
-        <div class="flex items-center gap-3 bg-white px-5 py-3 rounded-xl border border-slate-200 shadow-sm">
-          <img src="assets/images/branding/partner-umes.png" alt="University of Maryland Eastern Shore" class="h-10 object-contain">
+        <!-- University of Buea -->
+        <div class="flex items-center gap-3 bg-white px-4 py-3 rounded-xl border border-slate-200 shadow-sm">
+          <img src="assets/images/branding/partner-buea.jpg" alt="University of Buea" class="h-10 object-contain">
           <div class="text-left">
-            <span class="block text-xs font-bold text-slate-800">University of Maryland Eastern Shore</span>
-            <span class="block text-[10px] text-brand-pine font-medium">Historic USA Partnership</span>
+            <span class="block text-xs font-bold text-slate-800">University of Buea (UB)</span>
+            <span class="block text-[10px] text-emerald-700 font-medium">Anglo-Saxon Mentor University</span>
           </div>
         </div>
 
-        <!-- University of Buea -->
-        <div class="flex items-center gap-3 bg-white px-5 py-3 rounded-xl border border-slate-200 shadow-sm">
-          <img src="assets/images/branding/partner-buea.jpg" alt="University of Buea" class="h-10 object-contain">
+        <!-- University of Bamenda -->
+        <div class="flex items-center gap-3 bg-white px-4 py-3 rounded-xl border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-800 flex items-center justify-center font-extrabold text-xs border border-emerald-200">
+            UBa
+          </div>
           <div class="text-left">
-            <span class="block text-xs font-bold text-slate-800">University of Buea</span>
-            <span class="block text-[10px] text-slate-500 font-medium">National Academic Mentor</span>
+            <span class="block text-xs font-bold text-slate-800">University of Bamenda (UBa)</span>
+            <span class="block text-[10px] text-emerald-700 font-medium">Anglo-Saxon Mentor University</span>
+          </div>
+        </div>
+
+        <!-- UMES USA -->
+        <div class="flex items-center gap-3 bg-white px-4 py-3 rounded-xl border border-slate-200 shadow-sm">
+          <img src="assets/images/branding/partner-umes.png" alt="University of Maryland Eastern Shore" class="h-10 object-contain">
+          <div class="text-left">
+            <span class="block text-xs font-bold text-slate-800">UMES (USA)</span>
+            <span class="block text-[10px] text-brand-pine font-medium">International Partnership</span>
           </div>
         </div>
 
         <!-- Covenant University -->
-        <div class="flex items-center gap-3 bg-white px-5 py-3 rounded-xl border border-slate-200 shadow-sm">
+        <div class="flex items-center gap-3 bg-white px-4 py-3 rounded-xl border border-slate-200 shadow-sm">
           <img src="assets/images/branding/partner-covenant.png" alt="Covenant University" class="h-10 object-contain">
           <div class="text-left">
             <span class="block text-xs font-bold text-slate-800">Covenant University</span>
-            <span class="block text-[10px] text-slate-500 font-medium">Academic Exchange Partner</span>
+            <span class="block text-[10px] text-slate-600 font-medium">Academic Exchange Partner</span>
           </div>
         </div>
 
-        <!-- Cameroon Ministry Badge -->
-        <div class="flex items-center gap-3 bg-white px-5 py-3 rounded-xl border border-slate-200 shadow-sm">
-          <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-800 flex items-center justify-center font-bold text-xs">
-            CMR
+        <!-- MINESUP -->
+        <div class="flex items-center gap-3 bg-white px-4 py-3 rounded-xl border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-amber-50 text-amber-800 flex items-center justify-center font-extrabold text-[10px] border border-amber-200">
+            MINESUP
+          </div>
+          <div class="text-left">
+            <span class="block text-xs font-bold text-slate-800">Ministry of Higher Education</span>
+            <span class="block text-[10px] text-amber-700 font-medium">HND, BSc, MBA &amp; MSc</span>
+          </div>
+        </div>
+
+        <!-- MINSANTE -->
+        <div class="flex items-center gap-3 bg-white px-4 py-3 rounded-xl border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-800 flex items-center justify-center font-extrabold text-[10px] border border-emerald-200">
+            MINSANTE
           </div>
           <div class="text-left">
             <span class="block text-xs font-bold text-slate-800">Ministry of Public Health</span>
-            <span class="block text-[10px] text-emerald-700 font-medium">State Registered Nursing Approval</span>
+            <span class="block text-[10px] text-emerald-700 font-medium">SRN &amp; Nursing Assistant</span>
           </div>
         </div>
 
@@ -404,15 +439,15 @@
           </div>
           
           <h2 class="text-3xl sm:text-4xl font-extrabold font-serif text-brand-dark leading-tight">
-            Excellence in Biomedical Training, Technology &amp; Leadership
+            17 Years of Excellence in Management, Engineering &amp; Biomedical Training
           </h2>
 
           <p class="text-slate-600 leading-relaxed">
-            The <strong class="text-slate-800">Redemption Higher Institute of Biomedical and Management Sciences (RHIBMS)</strong> is a premier tertiary institution headquartered in Buea, Southwest Region, Cameroon. Established in 2010 under the authorization of the Ministry of Public Health and the Ministry of Higher Education, RHIBMS has evolved into a powerhouse for healthcare practitioners, engineers, and business leaders.
+            The <strong class="text-slate-800">Redemption Higher Institute of Biomedical and Management Sciences (RHIBMS)</strong> is a premier tertiary institution headquartered in Buea, Southwest Region, Cameroon. With <strong>17 years of training excellence</strong>, over <strong>10,000 certified graduates</strong>, and a current enrolment of approximately <strong>6,800 students</strong>, RHIBMS operates under the <strong class="text-slate-800">Ministry of Higher Education (MINESUP)</strong> and the <strong class="text-slate-800">Ministry of Public Health (MINSANTE)</strong>.
           </p>
 
           <p class="text-slate-600 leading-relaxed">
-            Our mission is simple yet transformative: to deliver world-class, practice-oriented education that empowers young Africans to solve urgent public health emergencies, pioneer technological innovation, and drive sustainable economic development.
+            Proudly mentored by Cameroon’s two Anglo-Saxon state universities — the <strong>University of Buea (UB)</strong> and the <strong>University of Bamenda (UBa)</strong> — and partnered internationally with the <strong>University of Maryland Eastern Shore (UMES, USA)</strong> and <strong>Covenant University (Nigeria)</strong>, RHIBMS delivers practice-oriented training across Management &amp; Accounting, Civil &amp; Computer Engineering, Biomedical Sciences, Agriculture, Education, and Communication.
           </p>
 
           <!-- Core Value Badges -->
@@ -422,8 +457,8 @@
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
               </div>
               <div>
-                <h4 class="text-sm font-bold text-slate-800">Clinical Mastery</h4>
-                <p class="text-xs text-slate-500 mt-0.5">Direct rotations at regional referral hospitals &amp; clinics.</p>
+                <h4 class="text-sm font-bold text-slate-800">Multi-Faculty Mastery</h4>
+                <p class="text-xs text-slate-500 mt-0.5">Management, Accounting, Civil Engineering, IT &amp; Clinical Wards.</p>
               </div>
             </div>
 
@@ -432,8 +467,8 @@
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
               </div>
               <div>
-                <h4 class="text-sm font-bold text-slate-800">Ministry Approved</h4>
-                <p class="text-xs text-slate-500 mt-0.5">Accredited State Registered Nursing &amp; HND diplomas.</p>
+                <h4 class="text-sm font-bold text-slate-800">UB, UBa &amp; Ministries</h4>
+                <p class="text-xs text-slate-500 mt-0.5">Approved by MINESUP &amp; MINSANTE; mentored by UB &amp; UBa.</p>
               </div>
             </div>
 
@@ -442,8 +477,8 @@
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
               </div>
               <div>
-                <h4 class="text-sm font-bold text-slate-800">Global Pathways</h4>
-                <p class="text-xs text-slate-500 mt-0.5">Collaborations with UMES USA for student advancement.</p>
+                <h4 class="text-sm font-bold text-slate-800">Global Trips &amp; Exchanges</h4>
+                <p class="text-xs text-slate-500 mt-0.5">Partnerships with UMES (USA) &amp; Covenant University + International Trips.</p>
               </div>
             </div>
 
@@ -709,23 +744,23 @@
         <!-- ARTICLE 2 -->
         <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200/80 hover-card-elevate flex flex-col">
           <div class="aspect-video overflow-hidden image-zoom-container relative">
-            <img src="assets/images/news/international-partnership.jpg" alt="UMES International Partnership" class="w-full h-full object-cover">
+            <img src="assets/images/news/international-partnership.jpg" alt="UMES, Covenant University & International Academic Trips" class="w-full h-full object-cover">
             <span class="absolute top-3 left-3 bg-brand-dark/90 text-white text-xs px-2.5 py-1 rounded-md font-semibold backdrop-blur-sm">
-              19 Sep
+              Global Exchange
             </span>
           </div>
           <div class="p-6 flex-1 flex flex-col justify-between">
             <div>
-              <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Global Accreditations</span>
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">International Trips &amp; Partnerships</span>
               <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2 hover:text-brand-pine transition-colors">
-                UMES and RHIBMS Forge Historic International Partnership
+                International Academic Trips, UMES (USA) &amp; Covenant University Alliance
               </h3>
               <p class="text-xs text-slate-500 leading-relaxed">
-                An academic memorandum with the University of Maryland Eastern Shore expands student exchange, degree completion, and medical faculty research collaboration.
+                RHIBMS organizes annual International Academic Excursions (Feb &amp; May 2027) alongside active partnerships with the University of Maryland Eastern Shore (UMES) and Covenant University for global student exposure and research.
               </p>
             </div>
             <div class="pt-4 border-t border-slate-100 mt-4 flex items-center justify-between text-xs font-semibold text-brand-pine">
-              <span>Read Full Article</span>
+              <a href="calendar.html" class="hover:underline">View Excursion Dates in Calendar</a>
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
             </div>
           </div>
@@ -1360,9 +1395,10 @@
             Redemption Higher Institute of Biomedical and Management Sciences (RHIBMS) is a leading higher education institution in Buea, Cameroon. Dedicated to training certified, ethical healthcare workers, tech innovators, and business leaders.
           </p>
           <div class="text-xs text-slate-400 space-y-1">
-            <p><strong>Approved:</strong> Ministry of Public Health (MINSANTE)</p>
-            <p><strong>Accredited:</strong> Ministry of Higher Education (MINESUP)</p>
-            <p><strong>Global Partner:</strong> Univ. of Maryland Eastern Shore (UMES USA)</p>
+            <p><strong>Accredited:</strong> Ministry of Higher Education (MINESUP) &amp; Ministry of Public Health (MINSANTE)</p>
+            <p><strong>Mentored By:</strong> University of Buea (UB) &amp; University of Bamenda (UBa)</p>
+            <p><strong>Global Partners:</strong> UMES (USA) &amp; Covenant University (Nigeria)</p>
+            <p><strong>Facebook:</strong> <a href="https://www.facebook.com/RHIBMS" target="_blank" rel="noopener noreferrer" class="text-blue-400 hover:underline">facebook.com/RHIBMS</a></p>
           </div>
         </div>
 
