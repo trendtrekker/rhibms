@@ -92,6 +92,10 @@
 
   add('engineering', 'Engineering & technology (Master\'s)', 'MSc in', 2, 'Information & Cyber Security|Computer Software Engineering', 'masters');
 
+  add('agriculture', 'Agriculture & food sciences (Master\'s)', 'MSc in', 2, 'Agriculture Production Technology|Crop Production Technology|Animal Production Technology|Food Technology|Agro Pastoral Entrepreneurship', 'masters');
+
+  add('education', 'Arts & education (Master\'s)', 'MSc in', 2, 'Education Management & Administration|Curriculum Development & Teaching|Special & Inclusive Education|Educational Leadership Management|Science of Education', 'masters');
+
   if (typeof module !== 'undefined' && module.exports) module.exports = groups;
   else window.rhibmsPrograms = groups;
 })();
