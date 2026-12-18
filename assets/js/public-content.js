@@ -38,7 +38,17 @@ document.addEventListener('DOMContentLoaded', () => {
           card.append(image);
         }
         card.id = 'news-' + row.id;
-        if (row.published_date) card.append(element('p',String(row.published_date).slice(0,10),'muted'));
+        if (row.published_at) {
+          const posted = new Date(row.published_at);
+          const time = element('time', 'Posted ' + new Intl.DateTimeFormat('en-GB', {
+            timeZone: 'Africa/Douala', day: 'numeric', month: 'short', year: 'numeric',
+            hour: '2-digit', minute: '2-digit', hour12: false
+          }).format(posted) + ' WAT', 'muted');
+          time.dateTime = posted.toISOString();
+          card.append(time);
+        } else if (row.published_date) {
+          card.append(element('p',String(row.published_date).slice(0,10),'muted'));
+        }
         card.append(element('h2',row.title),element('p',row.summary));
         if (host.dataset.limit) {
           const link = element('a','Read article');
