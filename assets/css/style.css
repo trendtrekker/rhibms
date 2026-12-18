@@ -194,3 +194,38 @@ html {
     text-align: center;
   }
 }
+
+/* Keep the full navigation on its own row when desktop links are visible. */
+#main-nav > div > div > a,
+#main-nav > div > div > div,
+#main-nav > div > div > a > div:first-child {
+  flex-shrink: 0;
+}
+#main-nav > div > div > a {
+  min-width: 0;
+}
+#main-nav > div > div > div a,
+#main-nav nav > a {
+  white-space: nowrap;
+}
+@media (min-width: 1024px) {
+  #main-nav > div > div {
+    height: auto;
+    min-height: 80px;
+    flex-wrap: wrap;
+    column-gap: 24px;
+    padding-top: 14px;
+  }
+  #main-nav > div > div > div {
+    margin-left: auto;
+  }
+  #main-nav > div > div > nav {
+    order: 3;
+    flex: 0 0 100%;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 14px;
+    padding: 12px 0 14px;
+    border-top: 1px solid #16301f1a;
+  }
+}
