@@ -4,3 +4,14 @@
 #public-records .card p{margin:10px 0}
 #public-records .card a{color:#20572e;text-decoration:underline;text-underline-offset:4px;font-weight:700}
 #public-records .muted{color:#53694d;font-size:.85rem}
+
+.special-hero-announcements{padding:18px 22px;border:1px solid #b9e99e80;border-radius:12px;background:#143421ed;max-width:42rem}
+.special-announcement-label{font-size:.7rem;text-transform:uppercase;letter-spacing:.13em;color:#b9e99e;margin:0 0 8px;font-weight:700}
+.special-hero-announcements a{display:block;color:white;font-weight:700;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere;padding:4px 0}
+.special-hero-announcements a:focus-visible{outline:3px solid #b9e99e;outline-offset:3px}
+.special-announcements{padding:48px 0;background:#eaf7e8;border-block:1px solid #16301f26}
+#announcement-list{display:grid;gap:16px;margin-top:24px}
+#announcement-list article{padding:24px;background:white;border-left:4px solid #5da027;border-radius:8px;scroll-margin-top:180px;overflow-wrap:anywhere}
+#announcement-list h3{font-size:1.2rem;font-weight:700;margin-bottom:8px}
+#announcement-list p{white-space:pre-wrap;line-height:1.7}
+#hero-announcements[hidden],#special-announcements[hidden]{display:none!important}

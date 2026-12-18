@@ -52,6 +52,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <link rel="stylesheet" href="/assets/css/news-cards.css">
 <script defer src="/assets/js/public-content.js"></script>
+<script defer src="/assets/js/announcements.js"></script>
 </head>
 <body class="bg-[#EAF7E8] text-slate-800 antialiased selection:bg-brand-emerald selection:text-white">
 
@@ -189,6 +190,8 @@
         
         <div class="lg:col-span-8 flex flex-col gap-6 hero-text-content">
           
+          <aside id="hero-announcements" class="special-hero-announcements" aria-label="Special announcements" hidden></aside>
+
           <!-- Announcement Pill -->
           <div id="hero-tag-pill" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-xs sm:text-sm font-medium text-emerald-300 w-fit">
             <span class="w-2 h-2 rounded-full bg-brand-amber animate-ping"></span>
@@ -400,6 +403,13 @@
   </section>
 
   <!-- ABOUT US OVERVIEW -->
+  <section id="special-announcements" class="special-announcements" aria-labelledby="announcements-heading" hidden>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 id="announcements-heading" class="text-3xl font-bold text-brand-dark">Special announcements</h2>
+      <div id="announcement-list"></div>
+    </div>
+  </section>
+
   <section id="about" class="py-20 bg-[#EAF7E8]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-12 items-center">

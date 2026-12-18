@@ -2,9 +2,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const token = localStorage.getItem('rhibms_admin_token');
   if (!token) { location.replace('/admin/login'); return; }
   const definitions = {
+    announcements: [['title','Announcement title','text',true],['body','Announcement message','textarea',true]],
     staff: [['name','Full name','text',true],['role','Position / role'],['department','Department'],['qualifications','Qualifications']],
     calendar: [['title','Activity','text',true],['date_label','Date or period as published','text',true],['start_date','Start date (optional)','date'],['end_date','End date (optional)','date'],['details','Details','textarea'],['office','Office responsible']],
-    news: [['title','Headline','text',true],['summary','Short summary','textarea'],['body','Article text','textarea',true],['published_date','Publication date','date',true],['image_alt','Picture description']]
+    news: [['title','Headline','text',true],['summary','Short summary','textarea'],['body','Article text','textarea',true],['published_at','Date and time posted (Cameroon time)','datetime-local'],['image_alt','Picture description']]
   };
   const statuses = ['received','under_review','awaiting_documents','completed','closed'];
   const list = document.getElementById('manager-list');
@@ -76,6 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
     editor.replaceChildren();
     renderList();
     const form = el('form');
+    if (kind === 'announcements') form.append(el('p','Published announcements appear in the homepage hero and the announcements section. Unpublish them when they are no longer needed.','muted'));
     const heading = el('h2', kind === 'wes' ? 'Verification request' : row ? 'Edit record' : 'New record');
     form.append(heading);
     let imageId = row?.image_id || null;
@@ -99,9 +101,13 @@ document.addEventListener('DOMContentLoaded', () => {
       for (const [key,label,type,required] of definitions[kind]) {
         let value = row?.[key];
         if (type === 'date') value = value ? String(value).slice(0,10) : key === 'published_date' ? new Date().toISOString().slice(0,10) : '';
+        if (type === 'datetime-local') {
+          value = value ? new Date(new Date(value).getTime() + 60 * 60 * 1000).toISOString().slice(0,16) : '';
+        }
         field(form,key,label,type,required,value);
       }
       if (kind === 'news') {
+        form.append(el('p','Leave the posting time blank to use the time the article is first published.','muted'));
         const label = el('label','News picture');
         label.htmlFor = 'news-picture';
         const upload = el('input');
@@ -182,7 +188,13 @@ document.addEventListener('DOMContentLoaded', () => {
       const payload = Object.fromEntries(new FormData(form));
       if (row) { payload.id = row.id; payload.updated_at = row.updated_at; }
       if (kind !== 'wes') payload.published = form.elements.published.checked;
-      if (kind === 'news') { delete payload['news-picture']; payload.image_id = imageId; }
+      if (kind === 'news') {
+        delete payload['news-picture'];
+        payload.image_id = imageId;
+        const localTime = payload.published_at;
+        payload.published_date = localTime ? localTime.slice(0,10) : (row?.published_date ? String(row.published_date).slice(0,10) : null);
+        payload.published_at = localTime ? new Date(localTime + ':00+01:00').toISOString() : null;
+      }
       saving = true;
       save.disabled = true;
       formStatus.hidden = false;
