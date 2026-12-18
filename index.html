@@ -50,6 +50,8 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<link rel="stylesheet" href="/assets/css/news-cards.css">
+<script defer src="/assets/js/public-content.js"></script>
 </head>
 <body class="bg-[#EAF7E8] text-slate-800 antialiased selection:bg-brand-emerald selection:text-white">
 
@@ -108,7 +110,7 @@
             <span>Campus Life</span>
             <span class="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
           </a>
-          <a href="#contact" class="hover:text-brand-pine transition-colors">Contact</a>
+          <a href="/news.html" class="hover:underline">News</a> <a href="/wes.html" class="hover:underline">WES verification</a> <a href="#contact" class="hover:text-brand-pine transition-colors">Contact</a>
         </nav>
 
         <!-- CTA & PORTAL BUTTONS -->
@@ -155,7 +157,7 @@
           </a>
           <a href="#news" class="hover:text-brand-pine">Latest News &amp; Events</a>
           <a href="#apply" class="hover:text-brand-pine">Admissions 2026/2027</a>
-          <a href="#contact" class="hover:text-brand-pine">Campus Location &amp; Contact</a>
+          <a href="/news.html" class="hover:underline">News</a> <a href="/wes.html" class="hover:underline">WES verification</a> <a href="#contact" class="hover:text-brand-pine">Campus Location &amp; Contact</a>
         </nav>
       </div>
       <div class="pt-6 border-t border-[#16301F]/10 flex flex-col gap-3">
@@ -696,103 +698,13 @@
   </section>
 
   <!-- LATEST NEWS & INSTITUTIONAL ACHIEVEMENTS -->
-  <section id="news" class="py-24 bg-[#d9eed6]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
-        <div>
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-brand-pine text-xs font-bold uppercase tracking-wider">
-            Campus Bulletin
-          </div>
-          <h2 class="text-3xl sm:text-4xl font-extrabold font-serif text-brand-dark mt-2">
-            Latest News &amp; Events
-          </h2>
-        </div>
-        <a href="#news" class="text-brand-pine font-bold text-sm flex items-center gap-1 hover:underline">
-          View All Campus Bulletins
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-        </a>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-8">
-        
-        <!-- ARTICLE 1 -->
-        <div class="bg-[#EAF7E8] rounded-2xl overflow-hidden shadow-sm border border-[#16301F]/15 hover-card-elevate flex flex-col">
-          <div class="aspect-video overflow-hidden image-zoom-container relative">
-            <img src="assets/images/news/startup-awards.jpg" alt="Startup Capital Awards" class="w-full h-full object-cover">
-            <span class="absolute top-3 left-3 bg-brand-dark/90 text-white text-xs px-2.5 py-1 rounded-md font-semibold backdrop-blur-sm">
-              08 Dec
-            </span>
-          </div>
-          <div class="p-6 flex-1 flex flex-col justify-between">
-            <div>
-              <span class="text-xs font-bold uppercase tracking-wider text-brand-gold">Student Empowerment</span>
-              <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2 hover:text-brand-pine transition-colors">
-                Empowering the Future: Startup Capital Awards for Graduating Students
-              </h3>
-              <p class="text-xs text-slate-500 leading-relaxed">
-                RHIBMS celebrated its latest graduating cohort with direct non-repayable seed capital grants to support health innovators and technical entrepreneurs.
-              </p>
-            </div>
-            <div class="pt-4 border-t border-[#16301F]/10 mt-4 flex items-center justify-between text-xs font-semibold text-brand-pine">
-              <span>Read Full Article</span>
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-            </div>
-          </div>
-        </div>
-
-        <!-- ARTICLE 2 -->
-        <div class="bg-[#EAF7E8] rounded-2xl overflow-hidden shadow-sm border border-[#16301F]/15 hover-card-elevate flex flex-col">
-          <div class="aspect-video overflow-hidden image-zoom-container relative">
-            <img src="assets/images/news/international-partnership.jpg" alt="UMES, Covenant University & International Academic Trips" class="w-full h-full object-cover">
-            <span class="absolute top-3 left-3 bg-brand-dark/90 text-white text-xs px-2.5 py-1 rounded-md font-semibold backdrop-blur-sm">
-              Global Exchange
-            </span>
-          </div>
-          <div class="p-6 flex-1 flex flex-col justify-between">
-            <div>
-              <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">International Trips &amp; Partnerships</span>
-              <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2 hover:text-brand-pine transition-colors">
-                International Academic Trips, UMES (USA) &amp; Covenant University Alliance
-              </h3>
-              <p class="text-xs text-slate-500 leading-relaxed">
-                RHIBMS organizes annual International Academic Excursions (Feb &amp; May 2027) alongside active partnerships with the University of Maryland Eastern Shore (UMES) and Covenant University for global student exposure and research.
-              </p>
-            </div>
-            <div class="pt-4 border-t border-[#16301F]/10 mt-4 flex items-center justify-between text-xs font-semibold text-brand-pine">
-              <a href="calendar.html" class="hover:underline">View Excursion Dates in Calendar</a>
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-            </div>
-          </div>
-        </div>
-
-        <!-- ARTICLE 3 -->
-        <div class="bg-[#EAF7E8] rounded-2xl overflow-hidden shadow-sm border border-[#16301F]/15 hover-card-elevate flex flex-col">
-          <div class="aspect-video overflow-hidden image-zoom-container relative">
-            <img src="assets/images/news/minister-visit.jpg" alt="Minister of Education Visits RHIBMS" class="w-full h-full object-cover">
-            <span class="absolute top-3 left-3 bg-brand-dark/90 text-white text-xs px-2.5 py-1 rounded-md font-semibold backdrop-blur-sm">
-              03 Dec
-            </span>
-          </div>
-          <div class="p-6 flex-1 flex flex-col justify-between">
-            <div>
-              <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Government Validation</span>
-              <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2 hover:text-brand-pine transition-colors">
-                Honorable Minister of Education and Public Health Delegation Visits RHIBMS
-              </h3>
-              <p class="text-xs text-slate-500 leading-relaxed">
-                The ministerial delegation inspected the newly fitted clinical simulation wards, praising RHIBMS as a premier standard for healthcare training in Cameroon.
-              </p>
-            </div>
-            <div class="pt-4 border-t border-[#16301F]/10 mt-4 flex items-center justify-between text-xs font-semibold text-brand-pine">
-              <span>Read Full Article</span>
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
+  <section id="news" class="py-16 bg-[#d9eed6]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <h2 class="text-3xl font-bold text-brand-dark">News &amp; announcements</h2>
+      <p id="content-status" role="status">Loading news…</p>
+      <button id="content-retry" hidden>Retry</button>
+      <div id="public-records" data-kind="news" data-limit="3" class="grid md:grid-cols-3 gap-6"></div>
+      <a class="inline-block mt-6 font-bold underline" href="/news.html">All news &amp; announcements</a>
     </div>
   </section>
 
@@ -1413,7 +1325,7 @@
             <li><a href="staff.html" class="hover:text-brand-amber transition-colors">Staff Directory &amp; Recruitment</a></li>
             <li><a href="student-affairs.html" class="hover:text-brand-amber transition-colors">Active Students' Affairs</a></li>
             <li><a href="admissions.html" class="hover:text-brand-amber transition-colors">Admissions 2026/2027</a></li>
-            <li><a href="#contact" class="hover:text-brand-amber transition-colors">Contact &amp; Location</a></li>
+            <li><a href="/news.html" class="hover:underline">News</a> <a href="/wes.html" class="hover:underline">WES verification</a> <a href="#contact" class="hover:text-brand-amber transition-colors">Contact &amp; Location</a></li>
           </ul>
         </div>
 

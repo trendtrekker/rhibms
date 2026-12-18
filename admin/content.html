@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Website content administration | RHIBMS</title><link rel="icon" href="/assets/images/branding/rhibms-crest.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/content.css"><script defer src="/assets/js/content-admin.js"></script></head>
+<body><header><div class="wrap"><a class="brand" href="/"><img src="/assets/images/branding/rhibms-crest.png" alt="">RHIBMS</a><nav aria-label="Administration"><a href="/admin">Admissions</a><a href="/admin/content.html">Website content &amp; WES</a><a href="/">View website</a></nav></div></header>
+<main class="wrap"><h1>Website content &amp; WES</h1><p>Maintain the calendar, staff directory and news, and review verification requests.</p>
+<div id="manager-tabs" class="tabs" aria-label="Manage section">
+<button data-kind="staff" aria-pressed="true">Staff</button><button data-kind="calendar" aria-pressed="false">Calendar</button>
+<button data-kind="news" aria-pressed="false">News</button><button data-kind="wes" aria-pressed="false">WES requests</button></div>
+<div class="tools"><input id="manager-search" type="search" aria-label="Search records" placeholder="Search records"><button id="manager-find" class="secondary">Search</button>
+<select id="wes-status-filter" aria-label="Filter WES requests by status" hidden><option value="">All statuses</option><option value="received">Received</option><option value="under_review">Under review</option><option value="awaiting_documents">Awaiting documents</option><option value="completed">Completed</option><option value="closed">Closed</option></select>
+<button id="manager-refresh" class="secondary">Refresh</button><button id="manager-new">New record</button></div>
+<p id="manager-status" role="status" class="notice" hidden></p>
+<div class="layout"><div><div id="manager-list" class="list"></div><div id="wes-pagination" class="tools" hidden>
+<button id="wes-previous" class="secondary">Previous</button><span id="wes-page"></span><button id="wes-next" class="secondary">Next</button></div></div>
+<div id="manager-editor" class="editor"><p>Choose a record to edit, or create a new one.</p></div></div></main><footer><div class="wrap">RHIBMS, Molyko, Buea, Cameroon · <a href="mailto:info@rhibms.com">info@rhibms.com</a></div></footer></body></html>
