@@ -33,6 +33,7 @@ CREATE TABLE IF NOT EXISTS site_news (
   image_alt TEXT NOT NULL DEFAULT '',
   published BOOLEAN NOT NULL DEFAULT FALSE,
   published_date DATE DEFAULT CURRENT_DATE,
+  published_at TIMESTAMPTZ,
   updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 CREATE TABLE IF NOT EXISTS wes_requests (
@@ -51,3 +52,5 @@ CREATE TABLE IF NOT EXISTS wes_requests (
   updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 CREATE INDEX IF NOT EXISTS wes_requests_created ON wes_requests(created_at DESC);
+
+ALTER TABLE site_news ADD COLUMN IF NOT EXISTS published_at TIMESTAMPTZ;
